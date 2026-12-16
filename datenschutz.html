@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zaytun – Datenschutzerklärung / Privacy Policy</title>
+<meta name="description" content="Datenschutzerklärung der App Zaytun – Gebetszeiten.">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+@font-face { font-family: Spectral; src: url(fonts/Spectral-Regular.ttf); font-weight: 400; font-display: swap; }
+@font-face { font-family: Spectral; src: url(fonts/Spectral-SemiBold.ttf); font-weight: 600; font-display: swap; }
+:root { --bg: #EFEBDE; --text: #26281A; --muted: #5C5E4C; --accent: #5A6632; --line: #D6D1BF; --card: #F7F4EA; color-scheme: light; }
+@media (prefers-color-scheme: dark) { :root { --bg: #141610; --text: #EFEBDE; --muted: #B4B29F; --accent: #B3BE74; --line: #34372A; --card: #1C1F17; color-scheme: dark; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; -webkit-text-size-adjust: 100%; }
+main { max-width: 680px; margin: 0 auto; padding: 48px 16px 64px; }
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 32px; }
+header img { width: 64px; height: 64px; border-radius: 15px; }
+h1, h2, h3 { font-family: Spectral, Georgia, serif; font-weight: 600; line-height: 1.25; }
+h1 { font-size: 32px; margin: 0; }
+h2 { font-size: 23px; margin: 40px 0 8px; }
+h3 { font-size: 19px; margin: 28px 0 6px; }
+header p { margin: 2px 0 0; color: var(--muted); }
+a { color: var(--accent); text-underline-offset: 3px; }
+nav { display: flex; flex-wrap: wrap; gap: 8px 20px; padding: 12px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-bottom: 8px; }
+section { border-top: 1px solid var(--line); margin-top: 40px; }
+section:first-of-type { border-top: 0; margin-top: 0; }
+.tabelle { overflow-x: auto; margin: 16px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { text-align: start; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+th { font-weight: 600; }
+code { font-size: 14px; background: var(--card); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
+td a, p a { overflow-wrap: anywhere; }
+.kontakt { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; margin: 24px 0; }
+mark { background: #E8B44A; color: #26281A; padding: 0 4px; }
+footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
+[dir="rtl"] { font-family: "Geeza Pro", "Noto Naskh Arabic", system-ui, sans-serif; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="icon.png" alt="" width="64" height="64">
+  <div><h1>Zaytun</h1><p><a href="index.html">Hilfe und Kontakt / Help</a></p></div>
+</header>
+<nav><a href="#de">Deutsch</a><a href="#en">English</a></nav>
+<section id="de" lang="de">
+<h1>Datenschutzerklärung — Zaytun</h1>
+<p><em>Stand: 24. November 2026 · Version 1.2</em></p>
+<p><strong>Kurzfassung:</strong> Zaytun speichert deine Daten <strong>nur lokal auf deinem Gerät</strong>. Es gibt keine Server, keine Benutzerkonten, keine Werbung und kein Tracking durch uns.</p>
+<h2>Welche Daten verarbeitet die App?</h2>
+<div class="tabelle"><table><thead><tr><th>Daten</th><th>Zweck</th><th>Wo gespeichert</th></tr></thead><tbody><tr><td>Gebetshistorie, Sunna, Dhikr-Zähler, Fasten, Ḥayḍ-Tage, Kaza, Einstellungen</td><td>Kernfunktion der App</td><td><strong>Nur auf deinem Gerät</strong> (lokaler Speicher)</td></tr><tr><td><strong>Ungefährer</strong> Standort oder gewählte Stadt</td><td>Abruf bzw. Berechnung der Gebetszeiten</td><td>Auf dem Gerät; an eine der beiden Zeitquellen gesendet (siehe unten)</td></tr><tr><td>Kalendereinträge</td><td>Optionales Eintragen der Gebetszeiten in deinen Geräte-Kalender</td><td>Auf dem Gerät (nur mit deiner Erlaubnis)</td></tr><tr><td>Benachrichtigungen</td><td>Gebets- und Adhan-Erinnerungen</td><td>Lokal auf dem Gerät geplant</td></tr></tbody></table></div>
+<h2>Datenweitergabe an Dritte</h2>
+<p>Die App verbindet sich mit <strong>genau zwei</strong> externen Diensten, und zwar ausschließlich, um Gebetszeiten zu erhalten. Welcher von beiden gefragt wird, hängt von deinem Ort und deiner Berechnungsmethode ab:</p>
+<div class="tabelle"><table><thead><tr><th>Dienst</th><th>Wann</th><th>Was übertragen wird</th></tr></thead><tbody><tr><td><strong>ezanvakti.emushaf.net</strong> — Spiegel der amtlichen Tabellen der türkischen Diyanet</td><td>Standardfall für die 1227 deutschen und 869 türkischen Orte, die die App kennt</td><td>Nur die <strong>Ortskennung</strong> dieser Tabelle (eine Zahl). Weder Koordinaten noch dein Name.</td></tr><tr><td><strong>api.aladhan.com</strong> — Berechnung</td><td>Wenn dein Ort dort nicht geführt ist oder du eine andere Berechnungsmethode gewählt hast</td><td><strong>Gerundete Koordinaten (≈ 1 km) oder Stadtname</strong>, dazu Methode und Rechtsschule.</td></tr></tbody></table></div>
+<p>In beiden Fällen werden <strong>keine persönlichen Identifikatoren</strong> (Name, E-Mail, Geräte-ID, Werbe-ID) übermittelt, und es wird nichts über dein Gebetsverhalten gesendet — die Anfrage lautet immer nur „welche Zeiten gelten an diesem Tag an diesem Ort?".</p>
+<p>Die Antworten werden <strong>auf dem Gerät zwischengespeichert</strong>, damit die App offline funktioniert und nicht bei jedem Öffnen erneut fragen muss.</p>
+<p>Datenschutz von Aladhan: <a href="https://aladhan.com/privacy-policy">https://aladhan.com/privacy-policy</a></p>
+<p>Darüber hinaus gibt es <strong>keine</strong> Weitergabe von Daten — keine Analyse-Dienste, keine Werbenetzwerke, kein Cloud-Backup durch uns.</p>
+<h2>Deine Kontrolle</h2>
+<ul><li><strong>Backup/Export:</strong> Du kannst deine Daten jederzeit selbst als Datei exportieren und importieren (Einstellungen → Daten &amp; Backup).</li><li><strong>Löschung:</strong> Deinstalliere die App — damit werden alle lokalen Daten entfernt. Eine Sicherungsdatei, die du selbst exportiert hast, bleibt dort, wo du sie abgelegt hast.</li><li><strong>Berechtigungen:</strong> Standort, Kalender und Benachrichtigungen kannst du in den Geräte-Einstellungen jederzeit widerrufen.</li></ul>
+<h2>Standort</h2>
+<p>Die App fragt <strong>ausdrücklich nur den ungefähren Standort</strong> ab (auf Android <code>ACCESS_COARSE_LOCATION</code>, auf iOS <code>NSLocationDefaultAccuracyReduced</code>). Für Gebetszeiten genügt der Ort auf etwa einen Kilometer genau; ein Kilometer Ost-West sind vier Sekunden Sonnenzeit. Der genaue Standort wird gar nicht erst erbeten.</p>
+<p>Die App fragt <strong>einmal</strong> und speichert das Ergebnis. Es gibt keine Hintergrundortung und keine Standortverfolgung.</p>
+<h2>Kinder</h2>
+<p>Die App enthält keine altersbeschränkten Inhalte und sammelt keine Daten von Kindern.</p>
+<h2>Kontakt</h2>
+<p>Bei Fragen zum Datenschutz: <strong><a href="mailto:mertsalici@icloud.com">mertsalici@icloud.com</a></strong></p>
+</section>
+<section id="en" lang="en">
+<h1>Privacy Policy — Zaytun</h1>
+<p><em>Last updated: 24 November 2026 · Version 1.2</em></p>
+<p><strong>In short:</strong> Zaytun stores your data <strong>only locally on your device</strong>. There are no servers, no user accounts, no ads, and no tracking by us.</p>
+<h2>What data does the app process?</h2>
+<div class="tabelle"><table><thead><tr><th>Data</th><th>Purpose</th><th>Stored where</th></tr></thead><tbody><tr><td>Prayer history, sunnah, dhikr counts, fasting, hayd days, qadāʾ, settings</td><td>Core app functionality</td><td><strong>On your device only</strong> (local storage)</td></tr><tr><td><strong>Approximate</strong> location or chosen city</td><td>Retrieving or calculating prayer times</td><td>On device; sent to one of the two time sources (see below)</td></tr><tr><td>Calendar events</td><td>Optionally writing prayer times into your device calendar</td><td>On device (only with your permission)</td></tr><tr><td>Notifications</td><td>Prayer and adhan reminders</td><td>Scheduled locally on device</td></tr></tbody></table></div>
+<h2>Sharing with third parties</h2>
+<p>The app connects to <strong>exactly two</strong> external services, solely to obtain prayer times. Which one is asked depends on your location and your calculation method:</p>
+<div class="tabelle"><table><thead><tr><th>Service</th><th>When</th><th>What is sent</th></tr></thead><tbody><tr><td><strong>ezanvakti.emushaf.net</strong> — mirror of the official tables of the Turkish Diyanet</td><td>The default for the 1227 German and 869 Turkish places the app knows</td><td>Only that table's <strong>place id</strong> (a number). Neither coordinates nor your name.</td></tr><tr><td><strong>api.aladhan.com</strong> — calculation</td><td>When your place is not listed there, or you chose a different calculation method</td><td><strong>Approximate coordinates (rounded, ~1 km) or city name</strong>, plus method and school.</td></tr></tbody></table></div>
+<p>In both cases <strong>no personal identifiers</strong> (name, email, device ID, advertising ID) are transmitted, and nothing about your prayer habits is sent — the request only ever asks "which times apply on this day in this place?"</p>
+<p>Responses are <strong>cached on your device</strong> so the app works offline and does not have to ask again on every launch.</p>
+<p>Aladhan privacy: <a href="https://aladhan.com/privacy-policy">https://aladhan.com/privacy-policy</a></p>
+<p>Beyond this there is <strong>no</strong> data sharing — no analytics services, no ad networks, no cloud backup by us.</p>
+<h2>Your control</h2>
+<ul><li><strong>Backup/Export:</strong> Export and import your data as a file anytime (Settings → Data &amp; Backup).</li><li><strong>Deletion:</strong> Uninstall the app to remove all local data. A backup file you exported yourself stays wherever you saved it.</li><li><strong>Permissions:</strong> Revoke location, calendar, and notification access anytime in device settings.</li></ul>
+<h2>Location</h2>
+<p>The app asks <strong>only for approximate location</strong> (Android <code>ACCESS_COARSE_LOCATION</code>, iOS <code>NSLocationDefaultAccuracyReduced</code>). Prayer times need your place to about a kilometre; one kilometre east–west is four seconds of solar time. Precise location is never requested.</p>
+<p>The app asks <strong>once</strong> and stores the result. There is no background location and no location tracking.</p>
+<h2>Children</h2>
+<p>The app contains no age-restricted content and collects no data from children.</p>
+<h2>Contact</h2>
+<p>Privacy questions: <strong><a href="mailto:mertsalici@icloud.com">mertsalici@icloud.com</a></strong></p>
+</section>
+<footer>Erzeugt aus store/PRIVACY.md · Generated from store/PRIVACY.md</footer>
+</main>
+</body>
+</html>
